@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: privacy
 title: Privacy Policy
 ---
 
@@ -53,4 +53,4 @@ If we ever change how the app handles data, this page will be updated and the ch
 
 ## Contact
 
-Questions about privacy? Open an issue at [github.com/cjtoolseram/samadhi/issues](https://github.com/cjtoolseram/samadhi/issues) or email cjtoolseram@gmail.com.
+Questions about privacy? Email [cjtoolseram@gmail.com](mailto:cjtoolseram@gmail.com).
